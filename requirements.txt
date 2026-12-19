@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+ccxt
+pandas
+numpy
+requests
